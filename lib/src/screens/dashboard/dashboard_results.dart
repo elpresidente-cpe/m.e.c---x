@@ -181,7 +181,7 @@ class DashboardResults extends StatelessWidget {
     fontWeight: FontWeight.bold,
     color: Colors.white,
   );
-
+  // comment
   Widget _legendRow({
     required Color color,
     required String label,
